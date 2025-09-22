@@ -1,4 +1,3 @@
-# Cardano Transactions on Preprod Network
 
 | Transaction Hash | Type | Link |
 |-----------------|------|------|
